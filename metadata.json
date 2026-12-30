@@ -1,0 +1,6 @@
+{
+  "name": "Junk Orbit Guns",
+  "description": "Defend Tumbler's Wake junk moon with drag-merged scrap turrets, swipe magnet harpoons, and hold-to-charge salvage lasers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
